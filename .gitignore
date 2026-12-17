@@ -1,0 +1,19 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & API keys (NEVER commit real keys)
+.env
+key.env
+*.env
+!.env.example
+
+# Local user data & logs
+data/*
+!data/.gitkeep
+
+# Local reference screenshots
+Screenshot *.png

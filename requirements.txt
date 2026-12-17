@@ -1,0 +1,12 @@
+# Core Gemini SDK & env loader
+google-genai>=3.8.0
+python-dotenv>=1.0.0
+
+# Optional OpenAI backend (Ollama works via stdlib without extra packages)
+openai>=1.0.0
+
+# Optional voice mode (mic input + text-to-speech)
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+# Note: microphone capture with SpeechRecognition on Windows also needs PyAudio:
+# pip install pyaudio
